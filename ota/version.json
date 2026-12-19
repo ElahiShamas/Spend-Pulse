@@ -1,10 +1,8 @@
 {
-  "webVersion": 2,
   "versionCode": 21,
   "versionName": "2.6.6",
-  "mandatory": false,
   "forceUpdate": false,
   "notes": "• Fixed Daily Streak resetting after midnight (IST local-timezone fix)\n• Admin broadcast announcements now trigger real Android phone notifications immediately\n• Auto-refresh on app resume",
   "url": "https://raw.githubusercontent.com/ElahiShamas/Spend-Pulse/main/ota/index.html",
-  "updatedAt": "2026-12-19T05:40:00.000Z"
+  "updatedAt": "2026-12-19T06:18:02.029Z"
 }
