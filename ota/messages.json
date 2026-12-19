@@ -1,6 +1,13 @@
 {
   "messages": [
     {
+      "id": "msg-20261219-342",
+      "title": "Test notification 2",
+      "body": "Tap Rewards and use today's gift code to unlock Pro Themes & 8 Quick-Add Shortcuts!",
+      "type": "announcement",
+      "date": "2026-12-19"
+    },
+    {
       "id": "msg-20261219-855",
       "title": "THANK YOU FOR DOWNLOADING OUR APP♥️",
       "body": "Update the app for smooth running!",
